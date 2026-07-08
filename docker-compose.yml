@@ -4,7 +4,7 @@ services:
     build: ./frontend
     container_name: bookstore-frontend
     ports:
-      - "5173:5173"
+      - "80:80"
     depends_on:
       - backend
     networks:
@@ -38,3 +38,4 @@ volumes:
 networks:
   bookstore-network:
     driver: bridge
+

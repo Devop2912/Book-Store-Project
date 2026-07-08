@@ -12,7 +12,7 @@ const ShowBook = () => {
 
   useEffect(() => {
     axios
-      .get(`http://localhost:5555/books/${id}`)
+      .get(`/books/${id}`)
       .then((response) => {
         setBooks(response.data);
         setLoading(false);
