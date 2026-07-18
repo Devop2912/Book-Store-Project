@@ -5,6 +5,9 @@ const router = express.Router();
 
 // Route for save a new book
 router.post("/", async (request, response) => {
+
+  console.log("POST /books called");
+  console.log(request.body);
   try {
     if (
       !request.body.title ||

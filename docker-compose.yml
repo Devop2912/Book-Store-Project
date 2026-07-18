@@ -23,7 +23,7 @@ services:
       - bookstore-network
 
   mongodb:
-    image: mongo:8
+    image: mongo:7
     container_name: bookstore-mongodb
     ports:
       - "27017:27017"
